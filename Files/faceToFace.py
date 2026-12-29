@@ -7,7 +7,7 @@ import requests
 from PIL import Image, ImageDraw, ImageFont
 
 credential = json.load(open('AzureCloudKeys.json'))
-API_KEY = 'N/A'
+API_KEY = os.environ["AZURE_FACE_API_KEY"]
 ENDPOINT = 'https://mycognitiveservicesresourcefacecomp.cognitiveservices.azure.com/'
 face_client = FaceClient(ENDPOINT, CognitiveServicesCredentials(API_KEY))
 
